@@ -119,7 +119,7 @@
     <xi:include href="calibrators/face-calib.xml" />
 
     <!-- WHOLEBODYDYNAMICS -->
-    <xi:include href="estimators/wholebodydynamics.xml" />
+    <!-- <xi:include href="estimators/wholebodydynamics.xml" /> -->
     <!-- RERUN -->
     <!-- <xi:include href="estimators/yarpLoggerRerun.xml" /> -->
     <!-- <xi:include href="./telemetry.xml" /> -->

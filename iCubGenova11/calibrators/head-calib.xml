@@ -35,7 +35,6 @@
         </group> 
 
         <param name="CALIB_ORDER"> (0 1 2) (3) (4 5) </param> 
-
         <action phase="startup" level="10" type="calibrate">
             <param name="target">head-mc_remapper</param>
         </action>
